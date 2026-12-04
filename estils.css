@@ -1,21 +1,31 @@
+/*Regla 1 Universal: Se aplica a todos los elementos de la página.*/
+
 *{
     font-family: "Roboto";
 }
+
+/*Regla 2: Se aplica a todos los elementos de tipo body.*/
 
 body{
     margin: 0;
     padding: 0 20%;
 }
+ 
+/*Regla 3: Se aplica a todos los elementos de tipo h1.*/
 
-h1{
+h1 {
     text-decoration: underline;
     color: darkcyan;
     text-align: center;
 }
 
+/*Regla 4: Se aplica a todos los elementos de tipo h2.*/
+
 .selector {
     color: lightcyan;
 }
+
+/*Regla 5: Se aplica a todos los elementos de tipo h2 con id universal.*/
 
 .selector {
     padding: 5%;
@@ -23,9 +33,13 @@ h1{
     border-radius: 5px;
 }
 
+/*Regla 6: Se aplica a todos los elementos de tipo h2 con id universal.*/
+
 #universal{
     color: lightgoldenrodyellow;
 }
+
+/*Regla 7: Se aplica a todos los elementos de tipo span.*/
 
 h2.selector,
 h2#universal{
@@ -34,21 +48,29 @@ h2#universal{
     border-radius: 5px;
 }
 
+/*Regla 8: Se aplica a todos los elementos de tipo span.*/
+
 span{
     font-weight: 900;
     background-color: black;
     color: white;
 }
 
+/*Regla 9: Se aplica a todos los elementos de tipo li.*/
+
 li > a{
     text-decoration: none;
 }
+
+/*Regla 10: Se aplica a todos los elementos de tipo h3.*/
 
 h3{
     background-color: rgba(0, 139, 139, 0,5);
     padding: 0.5px;
     border-radius: 5px;
 }
+
+/*Regla 11: Se aplica a todos los elementos de tipo div dentro del id gallery.*/
 
 #gallery div{
     width: 100%;
