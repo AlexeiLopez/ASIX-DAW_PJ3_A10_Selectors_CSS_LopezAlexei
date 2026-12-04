@@ -21,31 +21,21 @@ h1 {
 
 /*Regla 4: Se aplica a todos los elementos de tipo h2.*/
 
-.selector {
-    color: lightcyan;
-}
-
-/*Regla 5: Se aplica a todos los elementos de tipo h2 con id universal.*/
-
-.selector {
-    padding: 5%;
-    border: 1px solid darkcyan;
-    border-radius: 5px;
-}
-
-/*Regla 6: Se aplica a todos los elementos de tipo h2 con id universal.*/
-
-#universal{
-    color: lightgoldenrodyellow;
-}
-
-/*Regla 7: Se aplica a todos los elementos de tipo span.*/
-
 h2.selector,
 h2#universal{
     background-color: darkcyan;
     padding: 1%;
     border-radius: 5px;
+}
+
+/*Regla 5: Se aplica a todos las clases selector*/
+.selector{
+    color: lightgoldenrodyellow;
+}
+
+/*Regla 6: Se aplica a todos los id universal*/
+#universal{
+    color: lightgoldenrodyellow;
 }
 
 /*Regla 8: Se aplica a todos los elementos de tipo span.*/
